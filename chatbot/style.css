@@ -1,0 +1,234 @@
+/* Base Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 18px;
+}
+
+#toggleMode {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 20px;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Chat Area */
+.chatbox {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+.bot-message, .user-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: 80%;
+  word-wrap: break-word;
+  line-height: 1.5;
+}
+
+.bot-message {
+  background-color: #e0f0ff;
+  align-self: flex-start;
+  flex-direction: row;
+}
+
+.user-message {
+  background-color: #d1ffd6;
+  align-self: flex-end;
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.message-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #888;
+}
+
+.message-name {
+  font-weight: bold;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  align-self: center;
+}
+
+.message-text {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+}
+
+/* Input Section */
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#userInput {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+#sendBtn, #micBtn {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.controls button {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+}
+
+/* Auto-suggestions */
+.suggestions {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestion {
+  background-color: #eee;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* Typing Animation */
+.typing-indicator {
+  width: 60px;
+  height: 25px;
+  background-color: #e0f0ff;
+  border-radius: 20px;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.typing-indicator span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 2px;
+  background-color: #333;
+  border-radius: 50%;
+  animation: blink 1.2s infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark-mode .container {
+  background-color: #1f1f1f;
+}
+
+body.dark-mode .chatbox {
+  background-color: #2a2a2a;
+  border-color: #444;
+}
+
+body.dark-mode #toggleMode {
+  background-color: #eee;
+  color: #000;
+}
+
+body.dark-mode .bot-message {
+  background-color: #2f5f88;
+  color: #fff;
+}
+
+body.dark-mode .user-message {
+  background-color: #3e7f4c;
+  color: #fff;
+}
+
+body.dark-mode .suggestion {
+  background-color: #444;
+  color: #fff;
+}
+
+body.dark-mode .controls button {
+  background-color: #666;
+}

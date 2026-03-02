@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="admin-dashboard">
+  <div class="dashboard">
+    <h2>Manage FAQ Data</h2>
+    <textarea id="faqEditor" rows="20" cols="80"></textarea><br>
+    <button onclick="saveFAQ()">💾 Save</button>
+    <button onclick="logout()">🚪 Logout</button>
+    <p id="saveStatus"></p>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

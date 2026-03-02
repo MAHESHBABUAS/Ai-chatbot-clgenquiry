@@ -1,0 +1,126 @@
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/assets/custom-styles/general-custom-styles.php educator_edge_content_styles function */
+.edgt-content .edgt-content-inner > .edgt-full-width > .edgt-full-width-inner { padding-top: 0px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/assets/custom-styles/general-custom-styles.php educator_edge_content_styles function */
+.edgt-content .edgt-content-inner > .edgt-container > .edgt-container-inner { padding-top: 62px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/assets/custom-styles/general-custom-styles.php educator_edge_text_styles function */
+p { font-family: Rubik;font-style: normal;font-weight: 400;letter-spacing: 0.2px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/contactform7/custom-styles/contact-form.php educator_edge_contact_form7_button_hover_styles_1 function */
+.cf7_custom_style_1 input.wpcf7-form-control.wpcf7-submit:not([disabled]):hover { background-color: rgba(67, 67, 67, 1);}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/contactform7/custom-styles/contact-form.php educator_edge_contact_form7_button_hover_styles_2 function */
+.cf7_custom_style_2 input.wpcf7-form-control.wpcf7-submit:not([disabled]):hover { background-color: rgba(45, 118, 178, 1);}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/error404/custom-styles/custom-styles.php educator_edge_404_footer_top_general_styles function */
+.edgt-404-page .edgt-content { background-image: url(../images/404.png);background-position: center 0;background-size: cover;background-repeat: no-repeat;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/footer/admin/custom-styles/footer-custom-styles.php educator_edge_footer_bottom_general_styles function */
+.edgt-page-footer .edgt-footer-bottom-holder, .edgt-page-footer .edgt-footer-bottom-holder.dark, .edgt-page-footer .edgt-footer-bottom-holder.light { background-color: #275881;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/fixed-header/admin/custom-styles/fixed-header-custom-styles.php educator_edge_fixed_header_styles function */
+.edgt-page-header .edgt-fixed-wrapper.fixed .edgt-menu-area { background-color: rgba(30, 115, 190, 1)!important;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/fixed-header/admin/custom-styles/fixed-header-custom-styles.php educator_edge_fixed_header_styles function */
+.edgt-fixed-wrapper.fixed .edgt-main-menu > ul > li > a { color: #ffffff;font-size: 12.2px;font-weight: 500;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/header-minimal/admin/custom-styles/full-screen-menu-custom-styles.php educator_edge_fullscreen_menu_general_styles function */
+.edgt-fullscreen-menu-holder { background-image: url(../images/fullscreen-menu-pattern.png);background-repeat: repeat;background-position: 0 0;background-size: initial;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_header_general_styles function */
+.edgt-mobile-header .edgt-mobile-header-inner { height: 80px;background-color: #1e73be;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_navigation_styles function */
+.edgt-mobile-header .edgt-mobile-nav { background-color: #1e73be;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_navigation_styles function */
+.edgt-mobile-header .edgt-mobile-nav ul li a, .edgt-mobile-header .edgt-mobile-nav ul li h5 { border-bottom-color: #ffffff;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_navigation_styles function */
+.edgt-mobile-header .edgt-mobile-nav .edgt-grid > ul > li > a, .edgt-mobile-header .edgt-mobile-nav .edgt-grid > ul > li > h5 { color: #ffffff;font-size: 13px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_navigation_styles function */
+.edgt-mobile-header .edgt-mobile-nav .edgt-grid > ul > li.edgt-active-item > a, .edgt-mobile-header .edgt-mobile-nav .edgt-grid > ul > li > a:hover, .edgt-mobile-header .edgt-mobile-nav .edgt-grid > ul > li > h5:hover { color: #eeee22;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_navigation_styles function */
+.edgt-mobile-header .edgt-mobile-nav ul ul li a, .edgt-mobile-header .edgt-mobile-nav ul ul li h5 { color: #ffffff;font-size: 13px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_navigation_styles function */
+.edgt-mobile-header .edgt-mobile-nav ul ul li.current-menu-ancestor > a, .edgt-mobile-header .edgt-mobile-nav ul ul li.current-menu-item > a, .edgt-mobile-header .edgt-mobile-nav ul ul li a:hover, .edgt-mobile-header .edgt-mobile-nav ul ul li h5:hover { color: #eeee22;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_logo_styles function */
+.edgt-mobile-header .edgt-mobile-logo-wrapper a { max-height: 80px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_icon_styles function */
+.edgt-mobile-header .edgt-mobile-menu-opener a { color: #ffffff;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/mobile-header/admin/custom-styles/mobile-header-custom-styles.php educator_edge_mobile_icon_styles function */
+.edgt-mobile-header .edgt-mobile-menu-opener.edgt-mobile-menu-opened a { color: #eeee22;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/top-header/admin/custom-styles/top-header-custom-styles.php educator_edge_header_top_bar_styles function */
+.edgt-top-bar-background { height: 92px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/top-header/admin/custom-styles/top-header-custom-styles.php educator_edge_header_top_bar_styles function */
+.edgt-top-bar-background { background-color: rgba(255, 255, 255, 1);}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/types/top-header/admin/custom-styles/top-header-custom-styles.php educator_edge_header_top_bar_styles function */
+.edgt-top-bar { background-color: rgba(255, 255, 255, 1);}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_header_menu_area_styles function */
+.edgt-page-header .edgt-menu-area { background-color: rgba(30, 115, 190, 1);}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_header_menu_area_styles function */
+.edgt-page-header .edgt-menu-area .edgt-grid .edgt-vertical-align-containers { background-color: rgba(30, 115, 190, 1);}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_header_logo_area_styles function */
+.edgt-header-centered .edgt-logo-area .edgt-logo-wrapper { padding: ;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-main-menu > ul > li > a { color: #ffffff;font-size: 12.2px;font-weight: 500;padding: 0 2px;margin: 0 2px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-main-menu > ul > li > a:hover { color: #ffffff;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-main-menu > ul > li.edgt-active-item > a { color: #ffffff;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .second .inner > ul > li > a { color: #ffffff;font-size: 12.2px;font-weight: 500;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .second .inner > ul > li > a:hover, .edgt-drop-down .second .inner > ul > li.current-menu-ancestor > a, .edgt-drop-down .second .inner > ul > li.current-menu-item > a { color: #ffffff !important;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .wide .second .inner > ul > li > a { color: #ffffff;font-size: 12.2px;font-weight: 500;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .wide .second .inner > ul > li > a:hover, .edgt-drop-down .wide .second .inner > ul > li.current-menu-ancestor > a, .edgt-drop-down .wide .second .inner > ul > li.current-menu-item > a { color: #ffffff !important;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .second .inner ul li ul li a { color: #ffffff;font-size: 12.2px;font-weight: 500;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .second .inner ul li ul li a:hover, .edgt-drop-down .second .inner ul li ul li.current-menu-ancestor > a, .edgt-drop-down .second .inner ul li ul li.current-menu-item > a { color: #ffffff !important;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .wide .second .inner ul li ul li a { color: #ffffff;font-size: 12.2px;font-weight: 500;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/header/admin/custom-styles/header-custom-styles.php educator_edge_main_menu_styles function */
+.edgt-drop-down .wide .second .inner ul li ul li a:hover, .edgt-drop-down .wide .second .inner ul li ul li.current-menu-ancestor > a, .edgt-drop-down .wide .second .inner ul li ul li.current-menu-item > a { color: #ffffff !important;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/sidearea/admin/custom-styles/sidearea-custom-styles.php educator_edge_side_area_slide_from_right_type_style function */
+.edgt-side-menu-slide-from-right .edgt-side-menu { right: -0px;width: 0px;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/sidearea/admin/custom-styles/sidearea-custom-styles.php educator_edge_side_area_icon_color_styles function */
+.edgt-side-menu-button-opener { color: #eeee22;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/sidearea/admin/custom-styles/sidearea-custom-styles.php educator_edge_side_area_icon_color_styles function */
+.edgt-side-menu-button-opener:hover, .edgt-side-menu-button-opener.opened { color: #ffffff!important;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/sidearea/admin/custom-styles/sidearea-custom-styles.php educator_edge_side_area_icon_color_styles function */
+.edgt-side-menu a.edgt-close-side-menu { color: #eeee22;}
+
+/* generated in /home/lnphnyfvl2ds/public_html/wp-content/themes/educator/framework/modules/sidearea/admin/custom-styles/sidearea-custom-styles.php educator_edge_side_area_styles function */
+.edgt-side-menu { background-color: #ffde00;}
+
